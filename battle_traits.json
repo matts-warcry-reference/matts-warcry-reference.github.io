@@ -437,10 +437,10 @@
         "runemarks": []
     },
     {
-        "name": "Ogor Mawtribes Battle Trait",
+        "name": "Ravenous Gorging",
         "warband": "Ogor Mawtribes",
         "cost": "battle_trait",
-        "description": "Friendly fighters with this battle trait and the Brute or Agile runemarks can make the following action:\nDevour Corpse: Pick an enemy fighter that is taken down and roll a dice. Remove a number of damage points from this fighter equal to the roll. An enemy fighter cannot be picked as the target of this action more than once per battle.",
+        "description": "After an enemy fighter has been taken down by a melee attack action made by a friendly fighter with this battle trait, remove D3 damage points allocated to that friendly fighter.",
         "runemarks": []
     }
 ]
