@@ -60,6 +60,13 @@
         "runemarks": []
     },
     {
+        "name": "There are Grudges to be Settled!",
+        "warband": "Khazalite Holds",
+        "cost": "battle_trait",
+        "description": "Each time a friendly fighter with the Khazalite Holds runemark is taken down, pick another friendly fighter with the Khazalite Holds runemark. That fighter gains a grudge mark. Add 1 to the value of abilities used by fighters for each grudge mark they have.\nWhen a friendly fighter with the Hero runemark uses an ability, if they have 2 or more grudge marks, you can replace any Grimmdron or Kromdron runemarks in the effect of that ability with the Khazalite Holds runemark.",
+        "runemarks": []
+    },
+    {
         "name": "Aetherquartz Reserves",
         "warband": "Lumineth Realm-lords",
         "cost": "battle_trait",
